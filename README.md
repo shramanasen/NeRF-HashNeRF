@@ -10,21 +10,6 @@ forward-facing scenes:
 
 B31XS project, Shramana Sen, Heriot-Watt University.
 
-## Results (held-out test views)
-
-| Scene | Method | PSNR (dB) | SSIM | Training time |
-|---|---|---|---|---|
-| Fortress | NeRF | 32.61 ± 0.91 | 0.922 | 7 h 13 m |
-| Fortress | HashNeRF | 31.84 ± 1.21 | 0.912 | 4 h 42 m |
-| Fruits, 70 photos | NeRF | 25.71 ± 3.37 | 0.880 | 6 h 49 m |
-| Fruits, 70 photos | HashNeRF | 26.24 ± 4.25 | 0.840 | 4 h 14 m |
-
-Without the test view IMG_9280 (a photo with a hand shadow), Fruits PSNR is
-26.74 dB for NeRF and 27.39 dB for HashNeRF.
-
-Setup: one RTX 2080 Ti, PyTorch 2.6, 1,024 rays per iteration.
-NeRF: 200k iterations, Adam. HashNeRF: 50k iterations, RAdam (learning
-rate 0.01), 16 levels from 16 to 512 cells per side, 2^19 table slots per level.
 
 ## Repository layout
 
