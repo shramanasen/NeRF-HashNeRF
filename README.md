@@ -24,6 +24,7 @@ Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt U
 | `slurm/` | Slurm job scripts used on the GPU cluster |
 
 
+
 | RESULTS.md | all results: timings, training PSNR, test PSNR and SSIM for every run |
 
 | environment.yml | the conda environment used (rebuild with conda env create -f environment.yml) |
