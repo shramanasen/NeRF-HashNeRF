@@ -9,7 +9,7 @@ Fruits, my own iPhone capture, with camera poses from COLMAP, trained twice: on 
 
 | RESULTS.md | all results: timings, training PSNR, test PSNR and SSIM for every run |
 
-Shramana Sen, MSc, Imaging, Vision and High Performance Computing.
+Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt University and University of Edinburgh.
 
 
 ## Repository layout
