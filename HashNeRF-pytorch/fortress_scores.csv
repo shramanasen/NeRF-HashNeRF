@@ -1,0 +1,17 @@
+method,view_index,gt_file,pred_file,psnr_db,ssim
+NeRF,0,image000.png,000.png,31.4923,0.9034
+NeRF,8,image008.png,001.png,33.1968,0.9208
+NeRF,16,image016.png,002.png,34.2490,0.9352
+NeRF,24,image024.png,003.png,31.8256,0.9139
+NeRF,32,image032.png,004.png,32.3436,0.9227
+NeRF,40,image040.png,005.png,32.5337,0.9335
+HashNeRF,0,image000.png,000.png,30.1864,0.8849
+HashNeRF,8,image008.png,001.png,32.4346,0.9120
+HashNeRF,16,image016.png,002.png,33.8738,0.9313
+HashNeRF,24,image024.png,003.png,30.6024,0.8993
+HashNeRF,32,image032.png,004.png,31.9876,0.9133
+HashNeRF,40,image040.png,005.png,31.9656,0.9302
+NeRF,mean,,,32.6068,0.9216
+NeRF,std,,,0.9103,0.0110
+HashNeRF,mean,,,31.8417,0.9118
+HashNeRF,std,,,1.2106,0.0163

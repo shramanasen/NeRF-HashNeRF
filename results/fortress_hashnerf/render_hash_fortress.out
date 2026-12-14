@@ -1,0 +1,20 @@
+Loaded image data (378, 504, 3, 42) [378.         504.         421.41487125]
+Loaded ./data/nerf_llff_data/fortress 12.752075897929807 140.8233726873153
+recentered (3, 5)
+[[ 1.0000000e+00  8.8853841e-11  4.0031339e-10  7.8053706e-09]
+ [-8.8853841e-11  1.0000000e+00 -8.3621021e-09 -1.0643687e-08]
+ [-4.0031339e-10  8.3621021e-09  1.0000000e+00  4.6122643e-09]]
+Data:
+(42, 3, 5) (42, 378, 504, 3) (42, 2)
+HOLDOUT view is 21
+Found ckpts ['./logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/010000.tar', './logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/020000.tar', './logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/030000.tar', './logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/040000.tar', './logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/050000.tar']
+Reloading from ./logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/050000.tar
+Loaded checkpoint at iteration 49999; test views [0, 8, 16, 24, 32, 40]; size 504x378
+  view   0: PSNR 30.193 dB  -> 000.png
+  view   8: PSNR 32.444 dB  -> 001.png
+  view  16: PSNR 33.888 dB  -> 002.png
+  view  24: PSNR 30.609 dB  -> 003.png
+  view  32: PSNR 31.997 dB  -> 004.png
+  view  40: PSNR 31.975 dB  -> 005.png
+Average PSNR over the test set: 31.851 dB
+Saved plain renders in ./logs/fortress_test_hashXYZ_sphereVIEW_fine512_log2T19_lr0.01_decay10_RAdam_sparse1e-10_TV1e-06/testset_050000_plain

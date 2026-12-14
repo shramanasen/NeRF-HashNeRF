@@ -1,0 +1,52 @@
+################ track selection: random ################
+[1] 42 photos, 861 verified pairs, 36737 tracks (2809 inconsistent dropped)
+    camera 2, 4032x3024, prior focal 3261.38 px (from EXIF), principal point (2016.0, 1512.0)
+    tracks by number of photos they appear in: >=2: 36737, >=5: 17273, >=10: 9104, >=20: 3056, >=30: 1034, >=42: 48
+    tracks seen without a gap from the first photo of the order up to photo k: k=1: 7472, k=2: 3792, k=5: 1420, k=10: 737, k=20: 281, k=30: 130, k=42: 48
+    candidate tracks (seen in the first 3 photos of the order): 2451; kept 1500 (random)
+[2] W is 84 x 1500; observed 22.5%, 97660 missing entries; tracks seen in all photos: 33
+[3] SPOC filled 97660 entries in 71.7 s (fallbacks 2); sigma_5 = 2684.921
+    direct  : median perspective reprojection error 248.90 px, points in front 97.0%
+    mirrored: median perspective reprojection error 346.04 px, points in front 95.9%
+[4] chose direct solution
+[5] wrote /home/b31xs6/B31XS/nerf-pytorch/data/nerf_llff_data/fortress_spoc_random/poses_bounds.npy (42 photos)
+[6] vs reference:
+    relative rotation between camera pairs (no alignment needed): median 15.15 deg, 90th percentile 25.55, max 39.04
+    absolute rotation after aligning orientations: median 11.08 deg, max 20.60
+    camera position: median 99.9% of camera spread (max 168.8%)
+    for scale: the reference cameras' own relative rotations have median 5.13 deg (max 12.62)
+
+Timings (s):
+  1_read_and_tracks        3.67
+  2_build_W                0.13
+  3_spoc                  71.71
+  4_factorise              0.04
+  5_write                  0.04
+  total_spoc_route        75.58
+Saved /home/b31xs6/B31XS/nerf-pytorch/data/nerf_llff_data/fortress_spoc_random/spoc_report.json
+################ track selection: longest ################
+[1] 42 photos, 861 verified pairs, 36737 tracks (2809 inconsistent dropped)
+    camera 2, 4032x3024, prior focal 3261.38 px (from EXIF), principal point (2016.0, 1512.0)
+    tracks by number of photos they appear in: >=2: 36737, >=5: 17273, >=10: 9104, >=20: 3056, >=30: 1034, >=42: 48
+    tracks seen without a gap from the first photo of the order up to photo k: k=1: 7472, k=2: 3792, k=5: 1420, k=10: 737, k=20: 281, k=30: 130, k=42: 48
+    candidate tracks (seen in the first 3 photos of the order): 2451; kept 1500 (longest)
+[2] W is 84 x 1500; observed 31.0%, 86912 missing entries; tracks seen in all photos: 48
+[3] SPOC filled 86912 entries in 69.6 s (fallbacks 0); sigma_5 = 3418.039
+    direct  : median perspective reprojection error 271.80 px, points in front 94.8%
+    mirrored: median perspective reprojection error 269.74 px, points in front 95.8%
+[4] chose mirrored solution
+[5] wrote /home/b31xs6/B31XS/nerf-pytorch/data/nerf_llff_data/fortress_spoc_longest/poses_bounds.npy (42 photos)
+[6] vs reference:
+    relative rotation between camera pairs (no alignment needed): median 16.83 deg, 90th percentile 31.45, max 45.80
+    absolute rotation after aligning orientations: median 12.75 deg, max 26.06
+    camera position: median 99.5% of camera spread (max 169.5%)
+    for scale: the reference cameras' own relative rotations have median 5.13 deg (max 12.62)
+
+Timings (s):
+  1_read_and_tracks        3.80
+  2_build_W                0.14
+  3_spoc                  69.62
+  4_factorise              0.04
+  5_write                  0.04
+  total_spoc_route        73.64
+Saved /home/b31xs6/B31XS/nerf-pytorch/data/nerf_llff_data/fortress_spoc_longest/spoc_report.json
