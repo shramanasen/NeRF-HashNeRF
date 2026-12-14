@@ -24,7 +24,6 @@ Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt U
 | `results/scores/` | per-view PSNR and SSIM tables from `eval_testset.py` |
 | `tools/` | `colmap_to_llff.py`, `view_spread.py`, `eval_testset.py`, `plot_psnr_time.py`, `pipeline.py` |
 | `slurm/` | Slurm job scripts used on the GPU cluster |
-| `spoc/` | an attempt to estimate the Fortress camera poses with SPOC (Aguiar et al., ICIP 2008) instead of COLMAP; it did not give usable poses, so all runs use COLMAP poses |
 
 | environment.yml | the conda environment used (rebuild with conda env create -f environment.yml) |
 
