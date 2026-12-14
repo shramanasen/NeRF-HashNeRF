@@ -17,7 +17,7 @@ Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt U
 | `nerf-pytorch/` | NeRF code and configs as used for these runs |
 | `HashNeRF-pytorch/` | HashNeRF code and configs, plus `render_test_plain.py` (renders the test views) |
 | `data/fortress/`, `data/fruits2_ff/` | `poses_bounds.npy` and the 1/8-size training images (`images_8`); Fruits also has the original photos |
-| `colmap/` | COLMAP sparse models (text format) |
+| `colmap/` | COLMAP results for the Fruits photos (48 and 70): camera settings, the pose of each photo, and sparse 3D points; converted to poses_bounds.npy by tools/colmap_to_llff.py |
 | `results/<scene>_<method>/` | training logs (`.out`, `.err`), run settings and rendered test views (`run/`) |
 | `results/scores/` | per-view PSNR and SSIM tables from `eval_testset.py` |
 | `tools/` | `colmap_to_llff.py`, `view_spread.py`, `eval_testset.py`, `plot_psnr_time.py`, `pipeline.py` |
