@@ -7,8 +7,6 @@ forward-facing scenes:
 Fortress from the LLFF dataset (42 photos, 6 held out for testing)
 Fruits, my own iPhone capture, with camera poses from COLMAP, trained twice: on 48 photos and on 70 photos (every 8th photo held out). The 48 photos are part of the 70-photo set, so only the 70-photo data and runs are stored here; the 48-photo COLMAP model is in colmap/colmap_fruits.
 
-| RESULTS.md | all results: timings, training PSNR, test PSNR and SSIM for every run |
-
 Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt University and University of Edinburgh.
 
 
@@ -25,6 +23,7 @@ Shramana Sen, MSc, Imaging, Vision and High Performance Computing, Heriot Watt U
 | `tools/` | `colmap_to_llff.py`, `view_spread.py`, `eval_testset.py`, `plot_psnr_time.py`, `pipeline.py` |
 | `slurm/` | Slurm job scripts used on the GPU cluster |
 
+| RESULTS.md | all results: timings, training PSNR, test PSNR and SSIM for every run |
 | environment.yml | the conda environment used (rebuild with conda env create -f environment.yml) |
 
 Model checkpoints are not included (too large for GitHub).
